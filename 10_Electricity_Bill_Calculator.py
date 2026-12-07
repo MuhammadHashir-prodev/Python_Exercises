@@ -26,15 +26,15 @@ elif units == 0:
     print("TOTAL PAYABLE AMOUNT: Rs 0\n")
 
 elif units <= 100:
-    bill = units * 10                                                               #Calculating the total bill with Rs 10 as rate per unit.
+    bill = units * 10                                                               #Calculating the bill at Rs 10 per unit.
     print(f"\nTOTAL PAYABLE AMOUNT : Rs {bill}\n")
 
 elif units <= 200:
-    bill = units * 15                                                               #Calculating the total bill with Rs 15 as rate per unit.
+    bill = units * 15                                                               #Calculating the bill at Rs 15 per unit.
     print(f"\nTOTAL PAYABLE AMOUNT : Rs {bill}\n")
 
-elif units > 200:
-    bill = units * 20                                                               #Calculating the total bill with Rs 20 as rate per unit.
+else:
+    bill = units * 20                                                               #Calculating the bill at Rs 20 per unit.
     print(f"\nTOTAL PAYABLE AMOUNT : Rs {bill}\n")
 
 
